@@ -42,7 +42,7 @@
     * mode 2: email to me;
 
 
-知乎 (Chinese)：[https://blog.csdn.net/zymill]
+CSDN (Chinese)：[https://blog.csdn.net/zymill]
 
 flvAnalyser综述 (Chinese): [https://cloud.tencent.com/developer/article/2344723]
 

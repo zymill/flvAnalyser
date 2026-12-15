@@ -29,9 +29,10 @@
 
 ## 遇到 MSVCR120.dll 不存在的场景
 
-请点击  https://zhuanlan.zhihu.com/p/623106722
-
-参考上面链接文章第5小节 “运行错误指南”
+```
+缺MSVCR120.dll =>
+winget install Microsoft.VCRedist.2013.x64
+```
 
 ## flvAnalyser（Chinese or English）
 

@@ -1,3 +1,4 @@
+
 ## Switch Language
 ![switch_language](https://github.com/zymill/flvAnalyser/assets/18504455/fc204a6a-844f-4b57-98bc-0a69be93eddc)
 
@@ -13,6 +14,19 @@
 ## Enhanced RTMP v1
 ![enhanced_rtmp_03](https://github.com/zymill/flvAnalyser/assets/18504455/d6ae4388-ad00-4f00-be7e-4575cd742501)
 ...
+
+## play (播放)
+
+<center class="half">
+    <img src="image/play.png" width="1200"/>
+</center> 
+
+## unicode (utf-8)
+
+<center class="half">
+    <img src="image/unicode.png" width="400"/>
+</center> 
+
 ## 遇到 MSVCR120.dll 不存在的场景
 
 请点击  https://zhuanlan.zhihu.com/p/623106722
@@ -28,7 +42,7 @@
     * mode 2: email to me;
 
 
-知乎 (Chinese)：[https://www.zhihu.com/people/zymill]
+知乎 (Chinese)：[https://blog.csdn.net/zymill]
 
 flvAnalyser综述 (Chinese): [https://cloud.tencent.com/developer/article/2344723]
 
